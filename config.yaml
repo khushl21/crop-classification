@@ -1,0 +1,22 @@
+paths:
+  sentinel_raw: "C:/Users/vkhushl/Documents/agriculture-ai/model/data/sentinel2/raw"
+  ground_truth:
+    sugarcane: "C:/Users/vkhushl/Documents/agriculture-ai/model/data/ground_truth/Maharashtra_ground_truth_processed.tif"
+    rice_dir: "C:/Users/vkhushl/Documents/agriculture-ai/random-forest/data/ground_truth/rice"
+  processed: "C:/Users/vkhushl/Documents/agriculture-ai/random-forest/data/processed"
+  outputs: "C:/Users/vkhushl/Documents/agriculture-ai/random-forest/data/outputs"
+
+params:
+  patch_size: 128
+  bands: ["Blue", "Green", "Red", "NIR", "SWIR1", "SWIR2"] # Indices 0-5
+  years_train: [2019, 2020, 2021]
+  years_test: [2022]
+  classes:
+    background: 0
+    sugarcane: 1
+    rice: 2
+
+processing:
+  sugarcane_min_platform_size: 100 # pixels
+  apply_cc_filter: false # Disabled to save RAM (assuming input is pre-processed)
+  virtual_patching: true # Do not save physical patches

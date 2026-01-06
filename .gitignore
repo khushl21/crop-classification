@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Project Data (Large Files)
+# We ignore the data directory as it contains large TIFFs and CSVs
+data/
+data/sentinel2/
+data/ground_truth/
+data/processed/
+data/outputs/
+
+# Specific large files if they spill out
+*.tif
+*.joblib
+*.csv
+
+# Exceptions (if you want to track some small CSVs, uncomment below)
+# !data/small_config.csv

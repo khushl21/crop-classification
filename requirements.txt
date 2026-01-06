@@ -1,0 +1,10 @@
+rasterio
+xgboost
+scikit-learn
+numpy
+pandas
+geopandas
+opencv-python
+tqdm
+pyyaml
+shapely
